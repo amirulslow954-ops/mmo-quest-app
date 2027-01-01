@@ -1,0 +1,9 @@
+{
+  "appId": "com.amirul.mmoquest",
+  "appName": "MMO Quest",
+  "webDir": "www",
+  "server": {
+    "url": "https://amirulslow954-ops.github.io/mmo-quest-app/",
+    "cleartext": false
+  }
+}
